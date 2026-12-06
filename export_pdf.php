@@ -1,4 +1,10 @@
 <?php
+session_start();
+if (!isset($_SESSION['user'])) {
+    header("Location: login.php");
+    exit;
+}
+
 // 🔧 TIMEZONE FIX (PHP)
 date_default_timezone_set('Asia/Kolkata');
 
